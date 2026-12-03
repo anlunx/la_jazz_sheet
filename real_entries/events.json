@@ -1,38 +1,5 @@
 [
   {
-    "date": "2026-12-02",
-    "time": "07:30 PM",
-    "artist": "Tristan Cappel's \"North Star\"",
-    "venue": {
-      "name": "Sam First",
-      "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
-    },
-    "personnel": [
-      {
-        "name": "Tristan Cappel",
-        "instrument": "Saxophone"
-      },
-      {
-        "name": "Sasha Berliner",
-        "instrument": "Vibraphone"
-      },
-      {
-        "name": "Adam Hersh",
-        "instrument": "Piano"
-      },
-      {
-        "name": "Marlon Martinez",
-        "instrument": "Bass"
-      },
-      {
-        "name": "Efajemue Etoroma, Jr.",
-        "instrument": "Drums"
-      }
-    ],
-    "priceRange": "$XX",
-    "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
-  },
-  {
     "date": "2026-12-03",
     "time": "07:30 PM",
     "artist": "Max Walker Quintet",
@@ -62,7 +29,7 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$XX",
+    "priceRange": "$35",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -95,13 +62,13 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$XX",
+    "priceRange": "$35",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
     "date": "2026-12-05",
-    "time": "07:30 PM",
-    "artist": "Peter Bernstein / Graham Dechter Quintet",
+    "time": "09:30 PM",
+    "artist": "Peter Bernstein/Graham Dechter Quintet",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -128,13 +95,13 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$XX",
+    "priceRange": "$35",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
     "date": "2026-12-08",
     "time": "07:30 PM",
-    "artist": "Tuesday Happenings: Hosted by Gerald Clayton",
+    "artist": "Gerald Clayton",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -145,13 +112,13 @@
         "instrument": "Piano"
       }
     ],
-    "priceRange": "$XX",
+    "priceRange": "$35",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
     "date": "2026-12-09",
     "time": "07:30 PM",
-    "artist": "College Night at Sam First: USC & CalArts",
+    "artist": "College Night: USC & CalArts",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -166,7 +133,7 @@
         "instrument": "Saxophone"
       }
     ],
-    "priceRange": "$XX",
+    "priceRange": "$35",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -183,7 +150,7 @@
         "instrument": "Piano"
       }
     ],
-    "priceRange": "$XX",
+    "priceRange": "$35",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -212,7 +179,7 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$XX",
+    "priceRange": "$35",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -241,13 +208,13 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$XX",
+    "priceRange": "$35",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
     "date": "2026-12-15",
     "time": "07:30 PM",
-    "artist": "Tuesday Happenings: Hosted by Gerald Clayton",
+    "artist": "Gerald Clayton",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -258,7 +225,7 @@
         "instrument": "Piano"
       }
     ],
-    "priceRange": "$XX",
+    "priceRange": "$35",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -283,13 +250,13 @@
         "instrument": "Bass"
       }
     ],
-    "priceRange": "$XX",
+    "priceRange": "$35",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
     "date": "2026-12-17",
     "time": "07:30 PM",
-    "artist": "Shai Golan",
+    "artist": "Shai Golan Quartet",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -312,25 +279,25 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$XX",
+    "priceRange": "$35",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
     "date": "2026-12-18",
     "time": "07:30 PM",
-    "artist": "Gengis Don Presents: Out With The Old, In With The New",
+    "artist": "Gengis Don",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
     },
     "personnel": [],
-    "priceRange": "$XX",
+    "priceRange": "$35",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
     "date": "2026-12-19",
     "time": "07:30 PM",
-    "artist": "George Colligan featuring Noah Simpson",
+    "artist": "George Colligan & Noah Simpson",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -353,13 +320,13 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$XX",
+    "priceRange": "$35",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
     "date": "2026-12-22",
     "time": "07:30 PM",
-    "artist": "Tuesday Happenings: Hosted by Gerald Clayton",
+    "artist": "Gerald Clayton",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -370,7 +337,7 @@
         "instrument": "Piano"
       }
     ],
-    "priceRange": "$XX",
+    "priceRange": "$35",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -384,11 +351,11 @@
     "personnel": [
       {
         "name": "Alec Schulman",
-        "instrument": "Piano"
+        "instrument": "Piano/Vocals"
       },
       {
         "name": "Katisse Buckingham",
-        "instrument": "Saxophone"
+        "instrument": "Saxophone/Flute"
       },
       {
         "name": "Jermaine Paul",
@@ -399,13 +366,13 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$XX",
+    "priceRange": "$35",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
     "date": "2026-12-29",
     "time": "07:30 PM",
-    "artist": "Tuesday Happenings: Hosted by Devin Daniels",
+    "artist": "Devin Daniels",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -416,13 +383,13 @@
         "instrument": "Saxophone"
       }
     ],
-    "priceRange": "$XX",
+    "priceRange": "$35",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
     "date": "2026-12-30",
     "time": "07:30 PM",
-    "artist": "Joshua Wellington Wong \"Free Play\" Album Release",
+    "artist": "Joshua Wellington Wong",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -449,7 +416,24 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$XX",
+    "priceRange": "$35",
+    "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
+  },
+  {
+    "date": "2027-01-06",
+    "time": "09:30 PM",
+    "artist": "Jenny Scheinman",
+    "venue": {
+      "name": "Sam First",
+      "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
+    },
+    "personnel": [
+      {
+        "name": "Jenny Scheinman",
+        "instrument": "Violin"
+      }
+    ],
+    "priceRange": "$35",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   }
 ]
