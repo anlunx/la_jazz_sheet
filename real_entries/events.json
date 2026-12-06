@@ -1,38 +1,5 @@
 [
   {
-    "date": "2026-12-05",
-    "time": "07:30 PM",
-    "artist": "Peter Bernstein/Graham Dechter Quintet",
-    "venue": {
-      "name": "Sam First",
-      "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
-    },
-    "personnel": [
-      {
-        "name": "Peter Bernstein",
-        "instrument": "Guitar"
-      },
-      {
-        "name": "Graham Dechter",
-        "instrument": "Guitar"
-      },
-      {
-        "name": "Jacob Mann",
-        "instrument": "Piano"
-      },
-      {
-        "name": "Alex Frank",
-        "instrument": "Bass"
-      },
-      {
-        "name": "Ryan Shaw",
-        "instrument": "Drums"
-      }
-    ],
-    "priceRange": "$30",
-    "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
-  },
-  {
     "date": "2026-12-08",
     "time": "07:30 PM",
     "artist": "Tuesday Happenings: Hosted by Kevin Kanner",
@@ -50,13 +17,13 @@
         "instrument": "Piano"
       }
     ],
-    "priceRange": "$25",
+    "priceRange": "$30",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
     "date": "2026-12-09",
     "time": "07:30 PM",
-    "artist": "College Night at Sam First: USC & CalArts",
+    "artist": "College Night at Sam First: USC dir. by Katie Thiroux & CalArts dir. by Tim Shaghoian",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -71,13 +38,13 @@
         "instrument": "Saxophone"
       }
     ],
-    "priceRange": "$20",
+    "priceRange": "$30",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
     "date": "2026-12-10",
     "time": "07:30 PM",
-    "artist": "Paul Cornish Plays Geri Allen",
+    "artist": "\"Feed The Fire\" Presents: Paul Cornish Plays Geri Allen",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -94,7 +61,7 @@
   {
     "date": "2026-12-11",
     "time": "07:30 PM",
-    "artist": "Chick's Tunes: The Music of Chick Corea",
+    "artist": "\"Chick's Tunes: The Music of Chick Corea\" with Eric Scott Reed, Ralph Moore, Luca Alemanno & Marcello Carelli",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -117,13 +84,13 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$35",
+    "priceRange": "$30",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
     "date": "2026-12-12",
     "time": "07:30 PM",
-    "artist": "Chick's Tunes: The Music of Chick Corea",
+    "artist": "\"Chick's Tunes: The Music of Chick Corea\" with Eric Scott Reed, Ralph Moore, Luca Alemanno & Marcello Carelli",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -146,7 +113,7 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$35",
+    "priceRange": "$30",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -163,13 +130,13 @@
         "instrument": "Piano"
       }
     ],
-    "priceRange": "$25",
+    "priceRange": "$30",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
     "date": "2026-12-16",
     "time": "07:30 PM",
-    "artist": "Jimmy Branly Trio",
+    "artist": "Jimmy Branly Trio with Andy Langham & Rene Camacho",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -194,7 +161,7 @@
   {
     "date": "2026-12-17",
     "time": "07:30 PM",
-    "artist": "Shai Golan Quartet: Album Release Show",
+    "artist": "KCRW Presents: Third Thursdays with Shai Golan Quartet",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -275,7 +242,7 @@
         "instrument": "Piano"
       }
     ],
-    "priceRange": "$25",
+    "priceRange": "$30",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -289,11 +256,11 @@
     "personnel": [
       {
         "name": "Alec Schulman",
-        "instrument": "Piano"
+        "instrument": "Piano/Vocals"
       },
       {
         "name": "Katisse Buckingham",
-        "instrument": "Saxophone"
+        "instrument": "Saxophone/Flute"
       },
       {
         "name": "Jermaine Paul",
@@ -321,7 +288,7 @@
         "instrument": "Saxophone"
       }
     ],
-    "priceRange": "$25",
+    "priceRange": "$30",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -343,7 +310,7 @@
       },
       {
         "name": "Matt Stubbs",
-        "instrument": "Drums"
+        "instrument": "Guitar"
       },
       {
         "name": "Jermaine Paul",
@@ -351,7 +318,7 @@
       },
       {
         "name": "Angelo Velasquez",
-        "instrument": "Percussion"
+        "instrument": "Drums"
       }
     ],
     "priceRange": "$30",
@@ -360,7 +327,7 @@
   {
     "date": "2027-01-06",
     "time": "07:30 PM",
-    "artist": "Jenny Scheinman's All Species Parade",
+    "artist": "Jenny Scheinman's All Species Parade Album Release Concert",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -371,7 +338,7 @@
         "instrument": "Violin"
       }
     ],
-    "priceRange": "$35",
+    "priceRange": "$30",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -400,7 +367,7 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$35",
+    "priceRange": "$30",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -429,7 +396,36 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$35",
+    "priceRange": "$30",
+    "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
+  },
+  {
+    "date": "2027-01-09",
+    "time": "07:30 PM",
+    "artist": "Gilad Hekselman Quartet",
+    "venue": {
+      "name": "Sam First",
+      "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
+    },
+    "personnel": [
+      {
+        "name": "Gilad Hekselman",
+        "instrument": "Guitar"
+      },
+      {
+        "name": "Mark Turner",
+        "instrument": "Saxophone"
+      },
+      {
+        "name": "Luca Alemanno",
+        "instrument": "Bass"
+      },
+      {
+        "name": "Justin Brown",
+        "instrument": "Drums"
+      }
+    ],
+    "priceRange": "$30",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   }
 ]
