@@ -17,7 +17,7 @@
         "instrument": "Piano"
       }
     ],
-    "priceRange": "$30",
+    "priceRange": "$XX",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -38,7 +38,7 @@
         "instrument": "Saxophone"
       }
     ],
-    "priceRange": "$30",
+    "priceRange": "$XX",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -55,7 +55,7 @@
         "instrument": "Piano"
       }
     ],
-    "priceRange": "$30",
+    "priceRange": "$XX",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -84,7 +84,7 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$30",
+    "priceRange": "$XX",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -113,7 +113,7 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$30",
+    "priceRange": "$XX",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -130,7 +130,7 @@
         "instrument": "Piano"
       }
     ],
-    "priceRange": "$30",
+    "priceRange": "$XX",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -155,7 +155,7 @@
         "instrument": "Bass"
       }
     ],
-    "priceRange": "$30",
+    "priceRange": "$XX",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -184,7 +184,7 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$30",
+    "priceRange": "$XX",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -195,8 +195,13 @@
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
     },
-    "personnel": [],
-    "priceRange": "$30",
+    "personnel": [
+      {
+        "name": "Gengis Don",
+        "instrument": "Leader"
+      }
+    ],
+    "priceRange": "$XX",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -225,7 +230,7 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$30",
+    "priceRange": "$XX",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -242,7 +247,7 @@
         "instrument": "Piano"
       }
     ],
-    "priceRange": "$30",
+    "priceRange": "$XX",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -271,7 +276,7 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$30",
+    "priceRange": "$XX",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -288,7 +293,7 @@
         "instrument": "Saxophone"
       }
     ],
-    "priceRange": "$30",
+    "priceRange": "$XX",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -321,7 +326,7 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$30",
+    "priceRange": "$XX",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -338,13 +343,13 @@
         "instrument": "Violin"
       }
     ],
-    "priceRange": "$30",
+    "priceRange": "$XX",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
     "date": "2027-01-07",
     "time": "07:30 PM",
-    "artist": "Gilad Hekselman Quartet",
+    "artist": "Gilad Hekselman Quartet with Mark Turner, Luca Alemanno & Justin Brown",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -356,7 +361,7 @@
       },
       {
         "name": "Mark Turner",
-        "instrument": "Saxophone"
+        "instrument": "Tenor Saxophone"
       },
       {
         "name": "Luca Alemanno",
@@ -367,13 +372,13 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$30",
+    "priceRange": "$XX",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
     "date": "2027-01-08",
     "time": "07:30 PM",
-    "artist": "Gilad Hekselman Quartet",
+    "artist": "Gilad Hekselman Quartet with Mark Turner, Luca Alemanno & Justin Brown",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -385,7 +390,7 @@
       },
       {
         "name": "Mark Turner",
-        "instrument": "Saxophone"
+        "instrument": "Tenor Saxophone"
       },
       {
         "name": "Luca Alemanno",
@@ -396,13 +401,13 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$30",
+    "priceRange": "$XX",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
     "date": "2027-01-09",
     "time": "07:30 PM",
-    "artist": "Gilad Hekselman Quartet",
+    "artist": "Gilad Hekselman Quartet with Mark Turner, Luca Alemanno & Justin Brown",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -414,7 +419,7 @@
       },
       {
         "name": "Mark Turner",
-        "instrument": "Saxophone"
+        "instrument": "Tenor Saxophone"
       },
       {
         "name": "Luca Alemanno",
@@ -425,7 +430,7 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$30",
+    "priceRange": "$XX",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   }
 ]
