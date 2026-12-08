@@ -44,7 +44,7 @@
   {
     "date": "2026-12-10",
     "time": "07:30 PM",
-    "artist": "\"Feed The Fire\" Presents: Paul Cornish Plays Geri Allen",
+    "artist": "Feed The Fire Presents: Paul Cornish Plays Geri Allen",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -61,7 +61,7 @@
   {
     "date": "2026-12-11",
     "time": "07:30 PM",
-    "artist": "\"Chick's Tunes: The Music of Chick Corea\" with Eric Scott Reed, Ralph Moore, Luca Alemanno & Marcello Carelli",
+    "artist": "Chick's Tunes: The Music of Chick Corea with Eric Scott Reed, Ralph Moore, Luca Alemanno & Marcello Carelli",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -90,7 +90,7 @@
   {
     "date": "2026-12-12",
     "time": "07:30 PM",
-    "artist": "\"Chick's Tunes: The Music of Chick Corea\" with Eric Scott Reed, Ralph Moore, Luca Alemanno & Marcello Carelli",
+    "artist": "Chick's Tunes: The Music of Chick Corea with Eric Scott Reed, Ralph Moore, Luca Alemanno & Marcello Carelli",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -161,7 +161,7 @@
   {
     "date": "2026-12-17",
     "time": "07:30 PM",
-    "artist": "KCRW Presents: Third Thursdays with Shai Golan Quartet",
+    "artist": "KCRW Presents: Third Thursdays with Shai Golan: Album Release Show",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -195,19 +195,14 @@
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
     },
-    "personnel": [
-      {
-        "name": "Gengis Don",
-        "instrument": "Leader"
-      }
-    ],
+    "personnel": [],
     "priceRange": "$XX",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
     "date": "2026-12-19",
     "time": "07:30 PM",
-    "artist": "George Colligan & Noah Simpson Group",
+    "artist": "George Colligan featuring Noah Simpson",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -261,11 +256,11 @@
     "personnel": [
       {
         "name": "Alec Schulman",
-        "instrument": "Piano/Vocals"
+        "instrument": "Piano / Vocals"
       },
       {
         "name": "Katisse Buckingham",
-        "instrument": "Saxophone/Flute"
+        "instrument": "Saxophone / Flute"
       },
       {
         "name": "Jermaine Paul",
@@ -299,7 +294,7 @@
   {
     "date": "2026-12-30",
     "time": "07:30 PM",
-    "artist": "Joshua Wellington Wong \"Free Play\" Album Release",
+    "artist": "Joshua Wellington Wong Free Play Album Release",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -315,7 +310,7 @@
       },
       {
         "name": "Matt Stubbs",
-        "instrument": "Guitar"
+        "instrument": "Bass"
       },
       {
         "name": "Jermaine Paul",
@@ -349,7 +344,7 @@
   {
     "date": "2027-01-07",
     "time": "07:30 PM",
-    "artist": "Gilad Hekselman Quartet with Mark Turner, Luca Alemanno & Justin Brown",
+    "artist": "Gilad Hekselman Quartet with Mark Turner",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -378,7 +373,7 @@
   {
     "date": "2027-01-08",
     "time": "07:30 PM",
-    "artist": "Gilad Hekselman Quartet with Mark Turner, Luca Alemanno & Justin Brown",
+    "artist": "Gilad Hekselman Quartet with Mark Turner",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -407,7 +402,7 @@
   {
     "date": "2027-01-09",
     "time": "07:30 PM",
-    "artist": "Gilad Hekselman Quartet with Mark Turner, Luca Alemanno & Justin Brown",
+    "artist": "Gilad Hekselman Quartet with Mark Turner",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
