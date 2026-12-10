@@ -1,29 +1,8 @@
 [
   {
-    "date": "2026-12-08",
-    "time": "07:30 PM",
-    "artist": "Tuesday Happenings: Hosted by Kevin Kanner",
-    "venue": {
-      "name": "Sam First",
-      "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
-    },
-    "personnel": [
-      {
-        "name": "Kevin Kanner",
-        "instrument": "Drums"
-      },
-      {
-        "name": "Gerald Clayton",
-        "instrument": "Piano"
-      }
-    ],
-    "priceRange": "$XX",
-    "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
-  },
-  {
     "date": "2026-12-09",
     "time": "07:30 PM",
-    "artist": "College Night at Sam First: USC dir. by Katie Thiroux & CalArts dir. by Tim Shaghoian",
+    "artist": "College Night at Sam First: USC & CalArts",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -44,7 +23,7 @@
   {
     "date": "2026-12-10",
     "time": "07:30 PM",
-    "artist": "Feed The Fire Presents: Paul Cornish Plays Geri Allen",
+    "artist": "\"Feed The Fire\" Presents: Paul Cornish Plays Geri Allen",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -53,6 +32,18 @@
       {
         "name": "Paul Cornish",
         "instrument": "Piano"
+      },
+      {
+        "name": "Steve Lehman",
+        "instrument": "Saxophone"
+      },
+      {
+        "name": "Emma Dayhuff",
+        "instrument": "Bass"
+      },
+      {
+        "name": "Mailo Rakotonanahary",
+        "instrument": "Drums"
       }
     ],
     "priceRange": "$XX",
@@ -61,7 +52,7 @@
   {
     "date": "2026-12-11",
     "time": "07:30 PM",
-    "artist": "Chick's Tunes: The Music of Chick Corea with Eric Scott Reed, Ralph Moore, Luca Alemanno & Marcello Carelli",
+    "artist": "\"Chick's Tunes: The Music of Chick Corea\" with Eric Scott Reed",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -90,7 +81,7 @@
   {
     "date": "2026-12-12",
     "time": "07:30 PM",
-    "artist": "Chick's Tunes: The Music of Chick Corea with Eric Scott Reed, Ralph Moore, Luca Alemanno & Marcello Carelli",
+    "artist": "\"Chick's Tunes: The Music of Chick Corea\" with Eric Scott Reed",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -119,7 +110,7 @@
   {
     "date": "2026-12-15",
     "time": "07:30 PM",
-    "artist": "Tuesday Happenings: Hosted by Gerald Clayton",
+    "artist": "“Tuesday Happenings”: Hosted by Gerald Clayton",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -136,7 +127,7 @@
   {
     "date": "2026-12-16",
     "time": "07:30 PM",
-    "artist": "Jimmy Branly Trio with Andy Langham & Rene Camacho",
+    "artist": "Jimmy Branly Trio",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -161,7 +152,7 @@
   {
     "date": "2026-12-17",
     "time": "07:30 PM",
-    "artist": "KCRW Presents: Third Thursdays with Shai Golan: Album Release Show",
+    "artist": "KCRW Presents: \"Third Thursdays\" with Shai Golan: Album Release Show",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -190,12 +181,17 @@
   {
     "date": "2026-12-18",
     "time": "07:30 PM",
-    "artist": "Gengis Don Presents: Out With The Old, In With The New",
+    "artist": "“Gengis Don Presents: Out With The Old, In With The New”",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
     },
-    "personnel": [],
+    "personnel": [
+      {
+        "name": "Gengis Don",
+        "instrument": "Band Leader"
+      }
+    ],
     "priceRange": "$XX",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
@@ -217,7 +213,7 @@
         "instrument": "Trumpet"
       },
       {
-        "name": "Emiliano Lasansky",
+        "name": "Logan Kane",
         "instrument": "Bass"
       },
       {
@@ -231,7 +227,7 @@
   {
     "date": "2026-12-22",
     "time": "07:30 PM",
-    "artist": "Tuesday Happenings: Hosted by Gerald Clayton",
+    "artist": "“Tuesday Happenings”: Hosted by Gerald Clayton",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -277,7 +273,7 @@
   {
     "date": "2026-12-29",
     "time": "07:30 PM",
-    "artist": "Tuesday Happenings: Hosted by Devin Daniels",
+    "artist": "“Tuesday Happenings”: Hosted by Devin Daniels",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -294,7 +290,7 @@
   {
     "date": "2026-12-30",
     "time": "07:30 PM",
-    "artist": "Joshua Wellington Wong Free Play Album Release",
+    "artist": "Joshua Wellington Wong \"Free Play\" Album Release",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -310,7 +306,7 @@
       },
       {
         "name": "Matt Stubbs",
-        "instrument": "Bass"
+        "instrument": "Guitar"
       },
       {
         "name": "Jermaine Paul",
@@ -344,7 +340,7 @@
   {
     "date": "2027-01-07",
     "time": "07:30 PM",
-    "artist": "Gilad Hekselman Quartet with Mark Turner",
+    "artist": "Gilad Hekselman Quartet",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -356,7 +352,7 @@
       },
       {
         "name": "Mark Turner",
-        "instrument": "Tenor Saxophone"
+        "instrument": "Saxophone"
       },
       {
         "name": "Luca Alemanno",
@@ -373,7 +369,7 @@
   {
     "date": "2027-01-08",
     "time": "07:30 PM",
-    "artist": "Gilad Hekselman Quartet with Mark Turner",
+    "artist": "Gilad Hekselman Quartet",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -385,7 +381,7 @@
       },
       {
         "name": "Mark Turner",
-        "instrument": "Tenor Saxophone"
+        "instrument": "Saxophone"
       },
       {
         "name": "Luca Alemanno",
@@ -402,7 +398,7 @@
   {
     "date": "2027-01-09",
     "time": "07:30 PM",
-    "artist": "Gilad Hekselman Quartet with Mark Turner",
+    "artist": "Gilad Hekselman Quartet",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -414,7 +410,7 @@
       },
       {
         "name": "Mark Turner",
-        "instrument": "Tenor Saxophone"
+        "instrument": "Saxophone"
       },
       {
         "name": "Luca Alemanno",
@@ -422,6 +418,31 @@
       },
       {
         "name": "Justin Brown",
+        "instrument": "Drums"
+      }
+    ],
+    "priceRange": "$XX",
+    "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
+  },
+  {
+    "date": "2027-01-13",
+    "time": "07:30 PM",
+    "artist": "Kaisa Mäensivu: Kaisa's Machine",
+    "venue": {
+      "name": "Sam First",
+      "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
+    },
+    "personnel": [
+      {
+        "name": "Kaisa Mäensivu",
+        "instrument": "Bass"
+      },
+      {
+        "name": "Adam Hersh",
+        "instrument": "Piano"
+      },
+      {
+        "name": "Joe Peri",
         "instrument": "Drums"
       }
     ],
