@@ -1,34 +1,5 @@
 [
   {
-    "date": "2026-12-12",
-    "time": "07:30 PM",
-    "artist": "Eric Scott Reed",
-    "venue": {
-      "name": "Sam First",
-      "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
-    },
-    "personnel": [
-      {
-        "name": "Eric Scott Reed",
-        "instrument": "Piano"
-      },
-      {
-        "name": "Ralph Moore",
-        "instrument": "Tenor Saxophone"
-      },
-      {
-        "name": "Luca Alemanno",
-        "instrument": "Bass"
-      },
-      {
-        "name": "Marcello Carelli",
-        "instrument": "Drums"
-      }
-    ],
-    "priceRange": "$XX",
-    "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
-  },
-  {
     "date": "2026-12-15",
     "time": "07:30 PM",
     "artist": "Gerald Clayton",
@@ -42,13 +13,13 @@
         "instrument": "Piano"
       }
     ],
-    "priceRange": "$XX",
+    "priceRange": "$30",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
     "date": "2026-12-16",
     "time": "07:30 PM",
-    "artist": "Jimmy Branly Trio",
+    "artist": "Jimmy Branly Trio with Andy Langham & Rene Camacho",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -67,7 +38,7 @@
         "instrument": "Bass"
       }
     ],
-    "priceRange": "$XX",
+    "priceRange": "$30",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -96,7 +67,7 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$XX",
+    "priceRange": "$30",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -108,13 +79,13 @@
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
     },
     "personnel": [],
-    "priceRange": "$XX",
+    "priceRange": "$30",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
     "date": "2026-12-19",
     "time": "07:30 PM",
-    "artist": "George Colligan and Noah Simpson",
+    "artist": "George Colligan & Noah Simpson",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -137,7 +108,7 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$XX",
+    "priceRange": "$30",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -154,7 +125,7 @@
         "instrument": "Piano"
       }
     ],
-    "priceRange": "$XX",
+    "priceRange": "$30",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -183,7 +154,7 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$XX",
+    "priceRange": "$30",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -200,7 +171,7 @@
         "instrument": "Saxophone"
       }
     ],
-    "priceRange": "$XX",
+    "priceRange": "$30",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -222,18 +193,18 @@
       },
       {
         "name": "Matt Stubbs",
-        "instrument": "Bass"
+        "instrument": "Guitar"
       },
       {
         "name": "Jermaine Paul",
-        "instrument": "Drums"
+        "instrument": "Bass"
       },
       {
         "name": "Angelo Velasquez",
-        "instrument": "Percussion"
+        "instrument": "Drums"
       }
     ],
-    "priceRange": "$XX",
+    "priceRange": "$30",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -250,7 +221,7 @@
         "instrument": "Violin"
       }
     ],
-    "priceRange": "$XX",
+    "priceRange": "$30",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -279,7 +250,7 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$XX",
+    "priceRange": "$30",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -308,7 +279,7 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$XX",
+    "priceRange": "$30",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -337,7 +308,7 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$XX",
+    "priceRange": "$30",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -362,7 +333,7 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$XX",
+    "priceRange": "$30",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -391,7 +362,7 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$XX",
+    "priceRange": "$30",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -424,11 +395,11 @@
         "instrument": "Bass"
       },
       {
-        "name": "M. Bucater",
+        "name": "M.Bucater",
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$XX",
+    "priceRange": "$30",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -457,7 +428,36 @@
         "instrument": "Piano"
       }
     ],
-    "priceRange": "$XX",
+    "priceRange": "$30",
+    "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
+  },
+  {
+    "date": "2027-01-23",
+    "time": "07:30 PM",
+    "artist": "Nicole McCabe",
+    "venue": {
+      "name": "Sam First",
+      "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
+    },
+    "personnel": [
+      {
+        "name": "Nicole McCabe",
+        "instrument": "Alto Saxophone"
+      },
+      {
+        "name": "Logan Kane",
+        "instrument": "Bass"
+      },
+      {
+        "name": "Justin Brown",
+        "instrument": "Drums"
+      },
+      {
+        "name": "Paul Cornish",
+        "instrument": "Piano"
+      }
+    ],
+    "priceRange": "$30",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   }
 ]
