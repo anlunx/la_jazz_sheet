@@ -1,324 +1,8 @@
 [
   {
-    "date": "2026-01-05",
-    "time": "07:30 PM",
-    "artist": "Jermaine Paul",
-    "venue": {
-      "name": "Sam First",
-      "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
-    },
-    "personnel": [
-      {
-        "name": "Jermaine Paul",
-        "instrument": "Bass"
-      }
-    ],
-    "priceRange": "$35",
-    "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
-  },
-  {
-    "date": "2026-01-06",
-    "time": "07:30 PM",
-    "artist": "Jenny Scheinman",
-    "venue": {
-      "name": "Sam First",
-      "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
-    },
-    "personnel": [
-      {
-        "name": "Jenny Scheinman",
-        "instrument": "Violin"
-      }
-    ],
-    "priceRange": "$35",
-    "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
-  },
-  {
-    "date": "2026-01-07",
-    "time": "07:30 PM",
-    "artist": "Gilad Hekselman Quartet",
-    "venue": {
-      "name": "Sam First",
-      "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
-    },
-    "personnel": [
-      {
-        "name": "Gilad Hekselman",
-        "instrument": "Guitar"
-      },
-      {
-        "name": "Mark Turner",
-        "instrument": "Saxophone"
-      },
-      {
-        "name": "Luca Alemanno",
-        "instrument": "Bass"
-      },
-      {
-        "name": "Justin Brown",
-        "instrument": "Drums"
-      }
-    ],
-    "priceRange": "$35",
-    "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
-  },
-  {
-    "date": "2026-01-08",
-    "time": "07:30 PM",
-    "artist": "Gilad Hekselman Quartet",
-    "venue": {
-      "name": "Sam First",
-      "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
-    },
-    "personnel": [
-      {
-        "name": "Gilad Hekselman",
-        "instrument": "Guitar"
-      },
-      {
-        "name": "Mark Turner",
-        "instrument": "Saxophone"
-      },
-      {
-        "name": "Luca Alemanno",
-        "instrument": "Bass"
-      },
-      {
-        "name": "Justin Brown",
-        "instrument": "Drums"
-      }
-    ],
-    "priceRange": "$35",
-    "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
-  },
-  {
-    "date": "2026-01-09",
-    "time": "07:30 PM",
-    "artist": "Gilad Hekselman Quartet",
-    "venue": {
-      "name": "Sam First",
-      "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
-    },
-    "personnel": [
-      {
-        "name": "Gilad Hekselman",
-        "instrument": "Guitar"
-      },
-      {
-        "name": "Mark Turner",
-        "instrument": "Saxophone"
-      },
-      {
-        "name": "Luca Alemanno",
-        "instrument": "Bass"
-      },
-      {
-        "name": "Justin Brown",
-        "instrument": "Drums"
-      }
-    ],
-    "priceRange": "$35",
-    "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
-  },
-  {
-    "date": "2026-01-12",
-    "time": "07:30 PM",
-    "artist": "Gerald Clayton",
-    "venue": {
-      "name": "Sam First",
-      "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
-    },
-    "personnel": [
-      {
-        "name": "Gerald Clayton",
-        "instrument": "Piano"
-      }
-    ],
-    "priceRange": "$35",
-    "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
-  },
-  {
-    "date": "2026-01-13",
-    "time": "07:30 PM",
-    "artist": "Kaisa Mäensivu: Kaisa's Machine",
-    "venue": {
-      "name": "Sam First",
-      "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
-    },
-    "personnel": [
-      {
-        "name": "Kaisa Mäensivu",
-        "instrument": "Bass"
-      },
-      {
-        "name": "Adam Hersh",
-        "instrument": "Piano"
-      },
-      {
-        "name": "Joe Peri",
-        "instrument": "Drums"
-      }
-    ],
-    "priceRange": "$35",
-    "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
-  },
-  {
-    "date": "2026-01-15",
-    "time": "07:30 PM",
-    "artist": "Carol Robbins Quartet",
-    "venue": {
-      "name": "Sam First",
-      "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
-    },
-    "personnel": [
-      {
-        "name": "Carol Robbins",
-        "instrument": "Harp"
-      },
-      {
-        "name": "Larry Koonse",
-        "instrument": "Guitar"
-      },
-      {
-        "name": "Darek Oles",
-        "instrument": "Bass"
-      },
-      {
-        "name": "Christian Euman",
-        "instrument": "Drums"
-      }
-    ],
-    "priceRange": "$35",
-    "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
-  },
-  {
-    "date": "2026-01-16",
-    "time": "07:30 PM",
-    "artist": "Lado B Brazilian Project",
-    "venue": {
-      "name": "Sam First",
-      "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
-    },
-    "personnel": [
-      {
-        "name": "Catina DeLuna",
-        "instrument": "Vocals"
-      },
-      {
-        "name": "Otmaro Ruiz",
-        "instrument": "Piano"
-      },
-      {
-        "name": "Katisse Buckingham",
-        "instrument": "Saxophone"
-      },
-      {
-        "name": "Larry Koonse",
-        "instrument": "Guitar"
-      },
-      {
-        "name": "Edwin Livingston",
-        "instrument": "Bass"
-      },
-      {
-        "name": "M.Bucater",
-        "instrument": "Drums"
-      }
-    ],
-    "priceRange": "$35",
-    "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
-  },
-  {
-    "date": "2026-01-19",
-    "time": "07:30 PM",
-    "artist": "Larry Goldings, Peter Bernstein, Bill Stewart Organ Trio",
-    "venue": {
-      "name": "Sam First",
-      "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
-    },
-    "personnel": [
-      {
-        "name": "Larry Goldings",
-        "instrument": "Organ"
-      },
-      {
-        "name": "Peter Bernstein",
-        "instrument": "Guitar"
-      },
-      {
-        "name": "Bill Stewart",
-        "instrument": "Drums"
-      }
-    ],
-    "priceRange": "$35",
-    "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
-  },
-  {
-    "date": "2026-01-20",
-    "time": "07:30 PM",
-    "artist": "Larry Goldings, Peter Bernstein, Bill Stewart Organ Trio",
-    "venue": {
-      "name": "Sam First",
-      "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
-    },
-    "personnel": [
-      {
-        "name": "Larry Goldings",
-        "instrument": "Organ"
-      },
-      {
-        "name": "Peter Bernstein",
-        "instrument": "Guitar"
-      },
-      {
-        "name": "Bill Stewart",
-        "instrument": "Drums"
-      }
-    ],
-    "priceRange": "$35",
-    "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
-  },
-  {
-    "date": "2026-01-21",
-    "time": "07:30 PM",
-    "artist": "Larry Goldings, Peter Bernstein, Bill Stewart Organ Trio",
-    "venue": {
-      "name": "Sam First",
-      "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
-    },
-    "personnel": [
-      {
-        "name": "Larry Goldings",
-        "instrument": "Organ"
-      },
-      {
-        "name": "Peter Bernstein",
-        "instrument": "Guitar"
-      },
-      {
-        "name": "Bill Stewart",
-        "instrument": "Drums"
-      }
-    ],
-    "priceRange": "$35",
-    "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
-  },
-  {
-    "date": "2026-12-18",
-    "time": "07:30 PM",
-    "artist": "Gengis Don Presents: Out With The Old, In With The New",
-    "venue": {
-      "name": "Sam First",
-      "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
-    },
-    "personnel": [],
-    "priceRange": "$35",
-    "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
-  },
-  {
     "date": "2026-12-19",
     "time": "07:30 PM",
-    "artist": "George Colligan featuring Noah Simpson with Logan Kane & Anthony Fung",
+    "artist": "George Colligan featuring Noah Simpson",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -326,28 +10,28 @@
     "personnel": [
       {
         "name": "George Colligan",
-        "instrument": "Piano"
+        "instrument": "piano"
       },
       {
         "name": "Noah Simpson",
-        "instrument": "Trumpet"
+        "instrument": "trumpet"
       },
       {
         "name": "Logan Kane",
-        "instrument": "Bass"
+        "instrument": "bass"
       },
       {
         "name": "Anthony Fung",
-        "instrument": "Drums"
+        "instrument": "drums"
       }
     ],
-    "priceRange": "$35",
+    "priceRange": "$XX",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
     "date": "2026-12-22",
     "time": "07:30 PM",
-    "artist": "Gerald Clayton",
+    "artist": "Tuesday Happenings: Hosted by Gerald Clayton",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -355,10 +39,10 @@
     "personnel": [
       {
         "name": "Gerald Clayton",
-        "instrument": "Piano"
+        "instrument": "piano"
       }
     ],
-    "priceRange": "$35",
+    "priceRange": "$XX",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -372,28 +56,28 @@
     "personnel": [
       {
         "name": "Alec Schulman",
-        "instrument": "Piano"
+        "instrument": "piano/vocals"
       },
       {
         "name": "Katisse Buckingham",
-        "instrument": "Saxophone"
+        "instrument": "saxophone/flute"
       },
       {
         "name": "Sezin Ahmet Türkmenoğlu",
-        "instrument": "Bass"
+        "instrument": "bass"
       },
       {
         "name": "Clarence Penn",
-        "instrument": "Drums"
+        "instrument": "drums"
       }
     ],
-    "priceRange": "$35",
+    "priceRange": "$XX",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
     "date": "2026-12-29",
     "time": "07:30 PM",
-    "artist": "Devin Daniels",
+    "artist": "Tuesday Happenings: Hosted by Devin Daniels",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -401,16 +85,16 @@
     "personnel": [
       {
         "name": "Devin Daniels",
-        "instrument": "Saxophone"
+        "instrument": "saxophone"
       }
     ],
-    "priceRange": "$35",
+    "priceRange": "$XX",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
     "date": "2026-12-30",
     "time": "07:30 PM",
-    "artist": "Joshua Wellington Wong",
+    "artist": "Joshua Wellington Wong \"Free Play\" Album Release",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -418,26 +102,359 @@
     "personnel": [
       {
         "name": "Joshua Wellington Wong",
-        "instrument": "Piano"
+        "instrument": "piano"
       },
       {
         "name": "Devin Daniels",
-        "instrument": "Saxophone"
+        "instrument": "saxophone"
       },
       {
         "name": "Matt Stubbs",
-        "instrument": "Guitar"
+        "instrument": "guitar"
       },
       {
         "name": "Jermaine Paul",
-        "instrument": "Bass"
+        "instrument": "bass"
       },
       {
         "name": "Angelo Velasquez",
-        "instrument": "Drums"
+        "instrument": "drums"
       }
     ],
-    "priceRange": "$35",
+    "priceRange": "$XX",
+    "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
+  },
+  {
+    "date": "2027-01-05",
+    "time": "07:30 PM",
+    "artist": "Tuesday Happenings: Hosted by Jermaine Paul",
+    "venue": {
+      "name": "Sam First",
+      "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
+    },
+    "personnel": [
+      {
+        "name": "Jermaine Paul",
+        "instrument": "bass"
+      }
+    ],
+    "priceRange": "$XX",
+    "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
+  },
+  {
+    "date": "2027-01-06",
+    "time": "07:30 PM",
+    "artist": "Jenny Scheinman's All Species Parade Album Release Concert",
+    "venue": {
+      "name": "Sam First",
+      "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
+    },
+    "personnel": [
+      {
+        "name": "Jenny Scheinman",
+        "instrument": "violin"
+      }
+    ],
+    "priceRange": "$XX",
+    "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
+  },
+  {
+    "date": "2027-01-07",
+    "time": "07:30 PM",
+    "artist": "Gilad Hekselman Quartet",
+    "venue": {
+      "name": "Sam First",
+      "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
+    },
+    "personnel": [
+      {
+        "name": "Gilad Hekselman",
+        "instrument": "guitar"
+      },
+      {
+        "name": "Mark Turner",
+        "instrument": "saxophone"
+      },
+      {
+        "name": "Luca Alemanno",
+        "instrument": "bass"
+      },
+      {
+        "name": "Justin Brown",
+        "instrument": "drums"
+      }
+    ],
+    "priceRange": "$XX",
+    "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
+  },
+  {
+    "date": "2027-01-08",
+    "time": "07:30 PM",
+    "artist": "Gilad Hekselman Quartet",
+    "venue": {
+      "name": "Sam First",
+      "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
+    },
+    "personnel": [
+      {
+        "name": "Gilad Hekselman",
+        "instrument": "guitar"
+      },
+      {
+        "name": "Mark Turner",
+        "instrument": "saxophone"
+      },
+      {
+        "name": "Luca Alemanno",
+        "instrument": "bass"
+      },
+      {
+        "name": "Justin Brown",
+        "instrument": "drums"
+      }
+    ],
+    "priceRange": "$XX",
+    "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
+  },
+  {
+    "date": "2027-01-09",
+    "time": "07:30 PM",
+    "artist": "Gilad Hekselman Quartet",
+    "venue": {
+      "name": "Sam First",
+      "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
+    },
+    "personnel": [
+      {
+        "name": "Gilad Hekselman",
+        "instrument": "guitar"
+      },
+      {
+        "name": "Mark Turner",
+        "instrument": "saxophone"
+      },
+      {
+        "name": "Luca Alemanno",
+        "instrument": "bass"
+      },
+      {
+        "name": "Justin Brown",
+        "instrument": "drums"
+      }
+    ],
+    "priceRange": "$XX",
+    "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
+  },
+  {
+    "date": "2027-01-12",
+    "time": "07:30 PM",
+    "artist": "Tuesday Happenings: Hosted by Gerald Clayton",
+    "venue": {
+      "name": "Sam First",
+      "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
+    },
+    "personnel": [
+      {
+        "name": "Gerald Clayton",
+        "instrument": "piano"
+      }
+    ],
+    "priceRange": "$XX",
+    "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
+  },
+  {
+    "date": "2027-01-13",
+    "time": "07:30 PM",
+    "artist": "Kaisa Mäensivu: Kaisa's Machine",
+    "venue": {
+      "name": "Sam First",
+      "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
+    },
+    "personnel": [
+      {
+        "name": "Kaisa Mäensivu",
+        "instrument": "bass"
+      },
+      {
+        "name": "Adam Hersh",
+        "instrument": "piano"
+      },
+      {
+        "name": "Joe Peri",
+        "instrument": "drums"
+      }
+    ],
+    "priceRange": "$XX",
+    "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
+  },
+  {
+    "date": "2027-01-15",
+    "time": "07:30 PM",
+    "artist": "Carol Robbins Quartet",
+    "venue": {
+      "name": "Sam First",
+      "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
+    },
+    "personnel": [
+      {
+        "name": "Carol Robbins",
+        "instrument": "harp"
+      },
+      {
+        "name": "Larry Koonse",
+        "instrument": "guitar"
+      },
+      {
+        "name": "Darek Oles",
+        "instrument": "bass"
+      },
+      {
+        "name": "Christian Euman",
+        "instrument": "drums"
+      }
+    ],
+    "priceRange": "$XX",
+    "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
+  },
+  {
+    "date": "2027-01-16",
+    "time": "07:30 PM",
+    "artist": "Lado B Brazilian Project",
+    "venue": {
+      "name": "Sam First",
+      "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
+    },
+    "personnel": [
+      {
+        "name": "Catina DeLuna",
+        "instrument": "vocals"
+      },
+      {
+        "name": "Otmaro Ruiz",
+        "instrument": "piano"
+      },
+      {
+        "name": "Katisse Buckingham",
+        "instrument": "saxophone/flute"
+      },
+      {
+        "name": "Larry Koonse",
+        "instrument": "guitar"
+      },
+      {
+        "name": "Edwin Livingston",
+        "instrument": "bass"
+      },
+      {
+        "name": "M. Bucater",
+        "instrument": "drums"
+      }
+    ],
+    "priceRange": "$XX",
+    "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
+  },
+  {
+    "date": "2027-01-19",
+    "time": "07:30 PM",
+    "artist": "Larry Goldings, Peter Bernstein, Bill Stewart Organ Trio",
+    "venue": {
+      "name": "Sam First",
+      "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
+    },
+    "personnel": [
+      {
+        "name": "Larry Goldings",
+        "instrument": "organ"
+      },
+      {
+        "name": "Peter Bernstein",
+        "instrument": "guitar"
+      },
+      {
+        "name": "Bill Stewart",
+        "instrument": "drums"
+      }
+    ],
+    "priceRange": "$XX",
+    "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
+  },
+  {
+    "date": "2027-01-20",
+    "time": "07:30 PM",
+    "artist": "Larry Goldings, Peter Bernstein, Bill Stewart Organ Trio",
+    "venue": {
+      "name": "Sam First",
+      "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
+    },
+    "personnel": [
+      {
+        "name": "Larry Goldings",
+        "instrument": "organ"
+      },
+      {
+        "name": "Peter Bernstein",
+        "instrument": "guitar"
+      },
+      {
+        "name": "Bill Stewart",
+        "instrument": "drums"
+      }
+    ],
+    "priceRange": "$XX",
+    "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
+  },
+  {
+    "date": "2027-01-21",
+    "time": "07:30 PM",
+    "artist": "KCRW Presents: \"Third Thursdays\" with Larry Goldings, Peter Bernstein, Bill Stewart Organ Trio",
+    "venue": {
+      "name": "Sam First",
+      "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
+    },
+    "personnel": [
+      {
+        "name": "Larry Goldings",
+        "instrument": "organ"
+      },
+      {
+        "name": "Peter Bernstein",
+        "instrument": "guitar"
+      },
+      {
+        "name": "Bill Stewart",
+        "instrument": "drums"
+      }
+    ],
+    "priceRange": "$XX",
+    "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
+  },
+  {
+    "date": "2027-01-22",
+    "time": "07:30 PM",
+    "artist": "Feed the Fire Presents: Nicole McCabe 'Still Life' Album Release Show",
+    "venue": {
+      "name": "Sam First",
+      "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
+    },
+    "personnel": [
+      {
+        "name": "Nicole McCabe",
+        "instrument": "alto saxophone"
+      },
+      {
+        "name": "Logan Kane",
+        "instrument": "bass"
+      },
+      {
+        "name": "Justin Brown",
+        "instrument": "drums"
+      },
+      {
+        "name": "Gerald Clayton",
+        "instrument": "piano"
+      }
+    ],
+    "priceRange": "$XX",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   }
 ]
