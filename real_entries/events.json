@@ -13,7 +13,7 @@
         "instrument": "Bass"
       }
     ],
-    "priceRange": "$25",
+    "priceRange": "$35",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -30,7 +30,7 @@
         "instrument": "Violin"
       }
     ],
-    "priceRange": "$25",
+    "priceRange": "$35",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -59,7 +59,7 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$25",
+    "priceRange": "$35",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -88,7 +88,7 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$25",
+    "priceRange": "$35",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -117,7 +117,7 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$25",
+    "priceRange": "$35",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -134,7 +134,7 @@
         "instrument": "Piano"
       }
     ],
-    "priceRange": "$25",
+    "priceRange": "$35",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -159,7 +159,7 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$25",
+    "priceRange": "$35",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -188,7 +188,7 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$25",
+    "priceRange": "$35",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -217,7 +217,7 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$25",
+    "priceRange": "$35",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -254,7 +254,7 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$25",
+    "priceRange": "$35",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -279,7 +279,7 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$25",
+    "priceRange": "$35",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -304,7 +304,7 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$25",
+    "priceRange": "$35",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -329,13 +329,13 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$25",
+    "priceRange": "$35",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
     "date": "2026-01-22",
     "time": "07:30 PM",
-    "artist": "Feed the Fire Presents: Nicole McCabe 'Still Life' Album Release Show",
+    "artist": "Nicole McCabe 'Still Life' Album Release Show",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -358,13 +358,13 @@
         "instrument": "Piano"
       }
     ],
-    "priceRange": "$25",
+    "priceRange": "$35",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
     "date": "2026-01-23",
     "time": "07:30 PM",
-    "artist": "Feed the Fire Presents: Nicole McCabe 'Still Life' Album Release Show",
+    "artist": "Nicole McCabe 'Still Life' Album Release Show",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -387,7 +387,7 @@
         "instrument": "Piano"
       }
     ],
-    "priceRange": "$25",
+    "priceRange": "$35",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -416,7 +416,7 @@
         "instrument": "Piano"
       }
     ],
-    "priceRange": "$25",
+    "priceRange": "$35",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -433,7 +433,7 @@
         "instrument": "Saxophone"
       }
     ],
-    "priceRange": "$25",
+    "priceRange": "$35",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
@@ -466,7 +466,7 @@
         "instrument": "Drums"
       }
     ],
-    "priceRange": "$25",
+    "priceRange": "$35",
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   }
 ]
