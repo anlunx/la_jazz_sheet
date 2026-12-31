@@ -2,7 +2,7 @@
   {
     "date": "2026-01-05",
     "time": "07:30 PM",
-    "artist": "Tuesday Happenings: Hosted by Jermaine Paul",
+    "artist": "Jermaine Paul",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -19,7 +19,7 @@
   {
     "date": "2026-01-06",
     "time": "07:30 PM",
-    "artist": "Jenny Scheinman's All Species Parade Album Release Concert",
+    "artist": "Jenny Scheinman",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -55,7 +55,7 @@
         "instrument": "Bass"
       },
       {
-        "name": "Justin Brown",
+        "name": "Anthony Fung",
         "instrument": "Drums"
       }
     ],
@@ -84,7 +84,7 @@
         "instrument": "Bass"
       },
       {
-        "name": "Justin Brown",
+        "name": "Anthony Fung",
         "instrument": "Drums"
       }
     ],
@@ -113,7 +113,7 @@
         "instrument": "Bass"
       },
       {
-        "name": "Justin Brown",
+        "name": "Anthony Fung",
         "instrument": "Drums"
       }
     ],
@@ -123,7 +123,7 @@
   {
     "date": "2026-01-12",
     "time": "07:30 PM",
-    "artist": "Tuesday Happenings: Hosted by Gerald Clayton",
+    "artist": "Gerald Clayton",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -177,7 +177,7 @@
       },
       {
         "name": "Isaiah Harwood",
-        "instrument": "Unknown"
+        "instrument": "Guitar"
       },
       {
         "name": "Dario Bizio",
@@ -223,7 +223,7 @@
   {
     "date": "2026-01-16",
     "time": "07:30 PM",
-    "artist": "Lado B Brazilian Project",
+    "artist": "Lado B Brazilian Project - Catina DeLuna & Otmaro Ruiz",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -239,7 +239,7 @@
       },
       {
         "name": "Katisse Buckingham",
-        "instrument": "Saxophone"
+        "instrument": "Saxophone/Flute"
       },
       {
         "name": "Larry Koonse",
@@ -250,7 +250,7 @@
         "instrument": "Bass"
       },
       {
-        "name": "M. Bucater",
+        "name": "M.Bucater",
         "instrument": "Drums"
       }
     ],
@@ -310,7 +310,7 @@
   {
     "date": "2026-01-21",
     "time": "07:30 PM",
-    "artist": "KCRW Presents: Third Thursdays with Larry Goldings, Peter Bernstein, Bill Stewart Organ Trio",
+    "artist": "Larry Goldings, Peter Bernstein, Bill Stewart Organ Trio",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -335,7 +335,7 @@
   {
     "date": "2026-01-22",
     "time": "07:30 PM",
-    "artist": "Feed the Fire Presents: Nicole McCabe 'Still Life' Album Release Show",
+    "artist": "Nicole McCabe",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -364,7 +364,7 @@
   {
     "date": "2026-01-23",
     "time": "07:30 PM",
-    "artist": "Feed the Fire Presents: Nicole McCabe 'Still Life' Album Release Show",
+    "artist": "Nicole McCabe",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -393,7 +393,7 @@
   {
     "date": "2026-01-26",
     "time": "07:30 PM",
-    "artist": "Tuesday Happenings: Hosted by Paul Cornish",
+    "artist": "Paul Cornish",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -437,33 +437,25 @@
     "ticketLink": "https://www.samfirstbar.com/upcoming-shows"
   },
   {
-    "date": "2026-12-30",
+    "date": "2026-01-28",
     "time": "07:30 PM",
-    "artist": "Joshua Wellington Wong \"Free Play\" Album Release",
+    "artist": "Anthony Fung & the New World Trio",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
     },
     "personnel": [
       {
-        "name": "Joshua Wellington Wong",
-        "instrument": "Piano"
+        "name": "Anthony Fung",
+        "instrument": "Drums"
       },
       {
-        "name": "Devin Daniels",
-        "instrument": "Saxophone"
+        "name": "Andrew Renfroe",
+        "instrument": "Guitar"
       },
       {
-        "name": "Matt Stubbs",
-        "instrument": "Unknown"
-      },
-      {
-        "name": "Jermaine Paul",
+        "name": "Luca Alemanno",
         "instrument": "Bass"
-      },
-      {
-        "name": "Angelo Velasquez",
-        "instrument": "Unknown"
       }
     ],
     "priceRange": "$XX",
