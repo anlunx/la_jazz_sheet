@@ -2,7 +2,7 @@
   {
     "date": "2026-01-05",
     "time": "07:30 PM",
-    "artist": "Jermaine Paul",
+    "artist": "Tuesday Happenings: Hosted by Jermaine Paul",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -19,7 +19,7 @@
   {
     "date": "2026-01-06",
     "time": "07:30 PM",
-    "artist": "Jenny Scheinman",
+    "artist": "Jenny Scheinman's All Species Parade Album Release Concert",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -123,7 +123,7 @@
   {
     "date": "2026-01-12",
     "time": "07:30 PM",
-    "artist": "Gerald Clayton",
+    "artist": "Tuesday Happenings: Hosted by Gerald Clayton",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -177,7 +177,7 @@
       },
       {
         "name": "Isaiah Harwood",
-        "instrument": "Guitar"
+        "instrument": "Musician"
       },
       {
         "name": "Dario Bizio",
@@ -223,7 +223,7 @@
   {
     "date": "2026-01-16",
     "time": "07:30 PM",
-    "artist": "Lado B Brazilian Project - Catina DeLuna & Otmaro Ruiz",
+    "artist": "Lado B Brazilian Project",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -239,7 +239,7 @@
       },
       {
         "name": "Katisse Buckingham",
-        "instrument": "Saxophone"
+        "instrument": "Saxophone/Flute"
       },
       {
         "name": "Larry Koonse",
@@ -310,7 +310,7 @@
   {
     "date": "2026-01-21",
     "time": "07:30 PM",
-    "artist": "Larry Goldings, Peter Bernstein, Bill Stewart Organ Trio",
+    "artist": "KCRW Presents: Third Thursdays with Larry Goldings, Peter Bernstein, Bill Stewart Organ Trio",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -335,7 +335,7 @@
   {
     "date": "2026-01-22",
     "time": "07:30 PM",
-    "artist": "Nicole McCabe",
+    "artist": "Nicole McCabe 'Still Life' Album Release Show",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -364,7 +364,7 @@
   {
     "date": "2026-01-23",
     "time": "07:30 PM",
-    "artist": "Nicole McCabe",
+    "artist": "Nicole McCabe 'Still Life' Album Release Show",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
@@ -393,7 +393,7 @@
   {
     "date": "2026-01-26",
     "time": "07:30 PM",
-    "artist": "Paul Cornish",
+    "artist": "Tuesday Happenings: Hosted by Paul Cornish",
     "venue": {
       "name": "Sam First",
       "address": "6171 W Century Blvd #180, Los Angeles, CA 90045"
